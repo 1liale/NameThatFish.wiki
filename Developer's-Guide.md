@@ -33,7 +33,7 @@ Eslint is used to enforce style following the AirBnb style guide.
 > If you use VSCode, please install the ESLint and Prettier plugins. The setup instructions can be found [here](https://three29.com/set-up-eslint-and-prettier-for-react-native-projects/). 
 
 ## Documentation
-* Components should ahve descriptions where necessary.
+* Components should have descriptions where necessary.
 * Document function parameters where necessary.
 
 ## Committing to Github
